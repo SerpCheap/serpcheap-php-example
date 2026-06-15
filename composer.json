@@ -1,0 +1,15 @@
+{
+    "name": "serpcheap/serpcheap-php-example",
+    "description": "Minimal example using the official serp.cheap PHP SDK.",
+    "type": "project",
+    "license": "MIT",
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/SerpCheap/serpcheap-php" }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "serpcheap/serpcheap": "dev-master"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
